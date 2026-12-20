@@ -1,4 +1,4 @@
-# Malweares-Simulados
+# Malwares-Simulados
 
 - Simulação de Malwares em Python
 
